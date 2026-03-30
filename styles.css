@@ -4,7 +4,62 @@
   box-sizing: border-box;
 }
 
+:root {
+  --primary: #2563eb;
+  --secondary: #22c55e;
+  --text-main: #1f2937;
+}
+
 body {
-  background: #ffff;
-  color: #0000;
+  background: linear-gradient(135deg, #e0f2fe, #ecfdf5);
+  min-height: 100vh;
+  color: var(--text-main);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.todo-input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#todoInput  {
+ height: 3.2rem;
+  padding: 0 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.addBtn {
+  color: var(--primary);
+  border: 1px solid #cbd5e1;
+  height: 3.2rem;
+  padding: 0 0.75rem;
+  border-radius: 24x;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
 }

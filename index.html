@@ -7,14 +7,21 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <main class="container">
   <header>
-    <h1 class="title"></h1>
+    <h1 class="title">To Do App</h1>
   </header>
-  <section>
-    <input type="text" class="todoInput">
+  <section class="todo-input-section">
+    <label for="todoInput">New task</label>
+    <div class="input-group">
+    <input type="text" id="todoInput" maxLength="20" placeholder="Input your task" >
+    <button type="button" class="addBtn">Add</button>
+    </div>
   </section>
-  <footer>
-    <p class="copyright"></p>
+  </main>
+   <footer>
+    <p class="copyright">&copy 2026 Topi Tähtinen</p>
 </footer>
+
 </body>
 </html>
